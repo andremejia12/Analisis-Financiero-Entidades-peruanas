@@ -42,7 +42,7 @@ El análisis utiliza información publicada por la Superintendencia de Banca, Se
 Se desarrolló un dashboard interactivo para explorar la evolución financiera de las entidades seleccionadas.
 
 ### Finanzas
-<!-- Insertar captura de la página de finanzas -->
+[<!-- Insertar captura de la página de finanzas -->](https://github.com/andremejia12/Analisis-Financiero-Entidades-peruanas)
 
 ### Indicadores
 <!-- Insertar captura de la página de indicadores -->
