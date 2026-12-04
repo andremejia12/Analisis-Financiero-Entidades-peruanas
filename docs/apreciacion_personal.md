@@ -8,7 +8,9 @@ Uno de los resultados que más me sorprendió fue el ROE de CMAC Huancayo en 202
 
 Para ponerlo en perspectiva, el BCP registró aproximadamente S/ 203,989 millones en activos, mientras que CMAC Huancayo tuvo alrededor de S/ 10,934 millones. Esto significa que el BCP tenía casi 19 veces más activos, pero la diferencia entre sus niveles de ROE fue de apenas un punto porcentual.
 
-Personalmente, considero que este es uno de los hallazgos más interesantes del proyecto, porque demuestra que una entidad financiera más pequeña también puede gestionar sus recursos de manera rentable y competir en términos de indicadores con instituciones mucho más grandes. Además, Huancayo mostró un crecimiento importante durante el periodo: sus créditos aumentaron 86.4 % y su patrimonio 93.2 % entre 2020 y 2025.
+Personalmente, considero que este es uno de los hallazgos más interesantes del proyecto, porque demuestra que una entidad financiera más pequeña también puede gestionar sus recursos de manera rentable y competir en términos de indicadores con instituciones mucho más grandes.
+
+![CMAC Huancayo vs BCP (ROE) 2025](../images/Huacayo_bcp_roe_2025.png)
 
 **2. El año 2020 fue un periodo complicado para las cuatro entidades**
 
