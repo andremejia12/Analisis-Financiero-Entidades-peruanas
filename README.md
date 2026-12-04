@@ -1,67 +1,75 @@
-# Análisis Financiero Comparativo de Entidades Financieras Peruanas
+# Análisis Financiero Comparativo de Entidades Financieras Peruanas (2020–2025)
 
 ## Descripción del proyecto
 
-Proyecto de Business Intelligence orientado al análisis comparativo del desempeño financiero de cuatro entidades del sistema financiero peruano durante el periodo 2020–2025.
+Proyecto de análisis financiero y Business Intelligence enfocado en la evaluación comparativa del desempeño de cuatro entidades del sistema financiero peruano durante el periodo 2020–2025.
 
-El análisis utiliza información publicada por la Superintendencia de Banca, Seguros y AFP (SBS), con el objetivo de organizar, analizar y visualizar la evolución financiera de las entidades seleccionadas.
+Se utilizó información estadística publicada por la Superintendencia de Banca, Seguros y AFP (SBS), con el propósito de analizar la evolución de la situación financiera, los indicadores de desempeño y las tasas de interés de las entidades seleccionadas.
 
 ## Entidades analizadas
 
-- Banco de Crédito del Perú (BCP)
-- Interbank
-- Caja Municipal de Ahorro y Crédito Huancayo
-- Caja Municipal de Ahorro y Crédito Piura
+- Banco de Crédito del Perú (BCP).
+- Interbank.
+- CMAC Huancayo.
+- CMAC Piura.
 
 ## Objetivos
 
-- Analizar la evolución de los estados financieros.
+- Analizar la evolución de los estados financieros de las entidades.
 - Comparar indicadores de rentabilidad, liquidez, morosidad y eficiencia.
 - Examinar la evolución de las tasas de interés activas y pasivas.
-- Construir dashboards interactivos que faciliten la comparación entre entidades.
+- Desarrollar dashboards interactivos para facilitar la comparación financiera.
 
 ## Tecnologías utilizadas
 
 | Tecnología | Aplicación |
 |---|---|
 | Python | Extracción y consolidación de información |
-| Excel | Organización y preparación de datos |
-| Power BI | Visualización y análisis |
+| Microsoft Excel | Organización y preparación de datos |
+| Power BI | Modelado y visualización de información |
 | DAX | Desarrollo de medidas e indicadores |
 | Power Query | Transformación de datos |
 
-## Estructura del proyecto
+## Dashboard de Power BI
 
-- `docs/`: documentación y metodología.
-- `images/`: capturas del dashboard.
-- `powerbi/`: archivos y exportaciones de Power BI.
-- `scripts/`: scripts de procesamiento de datos.
+El dashboard permite explorar y comparar la información financiera de las entidades mediante indicadores, gráficos y filtros interactivos.
 
-## Dashboard
+Las siguientes imágenes muestran ejemplos del análisis correspondiente al año 2025.
 
-Se desarrolló un dashboard interactivo para explorar la evolución financiera de las entidades seleccionadas.
+### 1. Análisis financiero
 
-### Finanzas
-[<!-- Insertar captura de la página de finanzas -->](https://github.com/andremejia12/Analisis-Financiero-Entidades-peruanas)
+![Análisis financiero 2025](images/finanzas_2025.png)
 
-### Indicadores
-<!-- Insertar captura de la página de indicadores -->
+### 2. Indicadores financieros
 
-### Tasas de interés
-<!-- Insertar captura de la página de tasas -->
+![Indicadores financieros 2025](images/indicadores_2025.png)
+
+### 3. Tasas de interés
+
+![Tasas de interés 2025](images/tasas_2025.png)
+
+## Metodología
+
+1. Recopilación de información estadística publicada por la SBS.
+2. Extracción y consolidación de información mediante Python.
+3. Organización y transformación de los datos utilizando Excel y Power Query.
+4. Construcción del modelo de datos en Power BI.
+5. Desarrollo de medidas DAX y visualizaciones para el análisis comparativo.
 
 ## Fuente de información
 
 Superintendencia de Banca, Seguros y AFP (SBS) – Perú.
 
-Los datos utilizados corresponden a publicaciones estadísticas oficiales de la SBS para el periodo 2020–2025.
+[Portal estadístico de la SBS](https://www.sbs.gob.pe/estadisticas-y-publicaciones/estadisticas-/sistema-financiero_)
 
-## Alcance y consideraciones
+## Alcance del proyecto
 
-El proyecto tiene un enfoque descriptivo y comparativo. Los resultados deben interpretarse considerando las características y diferencias de cada entidad, así como las particularidades de las fuentes estadísticas utilizadas.
+El proyecto tiene un enfoque descriptivo y comparativo. Los resultados permiten observar tendencias y diferencias entre las entidades analizadas durante el periodo de estudio.
+
+Las comparaciones consideran las características y particularidades de la información estadística utilizada.
 
 ## Autor
 
-Paolo Andre Mejia Ambrosio- Estudiante de Ingeniería Informática – Universidad Nacional Federico Villarreal.
+Paolo Andre Mejia Ambrosio - Estudiante de Ingeniería Informática – Universidad Nacional Federico Villarreal.
 
-Intereses: Análisis de Datos, Business Intelligence y automatización de procesos.
+**Áreas de interés:** Análisis de Datos, Business Intelligence y automatización de procesos.
