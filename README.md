@@ -42,11 +42,11 @@ Las siguientes imágenes muestran ejemplos del análisis correspondiente al año
 
 ### 2. Indicadores financieros
 
-![Indicadores financieros 2025](images/indicadores_2025.png)
+![Indicadores financieros 2025](images/Indicadores_2025.png)
 
 ### 3. Tasas de interés
 
-![Tasas de interés 2025](images/tasas_2025.png)
+![Tasas de interés 2025](images/Tasas_2025.png)
 
 ## Metodología
 
