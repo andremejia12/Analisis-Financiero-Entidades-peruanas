@@ -38,11 +38,15 @@ Uno de los casos más particulares del análisis fue el de CMAC Piura. Durante l
 
 Este acontecimiento tuvo un impacto importante en los indicadores de Piura. Por ejemplo, sus activos crecieron 43.03 % en 2024, pero disminuyeron 17.22 % en 2025. También observé que su apalancamiento llegó a 11.43 veces en 2024, mientras que su ROE cayó hasta 4.04 % y su ROA hasta 0.36 %.
 
+**Apalancamiento CMAC PIURA 2024**
+
+![APALANCAMIENTO Caja Piura 2024](../images/Apalancamientos_cmac_piura_2024.png)
+
+Lo que más me llamó la atención fue que, a pesar de incorporar una mayor cantidad de activos y pasivos, esto no significó una mejora inmediata de su rentabilidad. Por el contrario, su morosidad continuó aumentando y llegó a 9.53 % en 2025, el nivel más alto entre las cuatro entidades analizadas.
+
 **CMAC PIURA en 2025**
 
 ![Caja Piura 2025](../images/CMAC_PIURA_2025.png)
-
-Lo que más me llamó la atención fue que, a pesar de incorporar una mayor cantidad de activos y pasivos, esto no significó una mejora inmediata de su rentabilidad. Por el contrario, su morosidad continuó aumentando y llegó a 9.53 % en 2025, el nivel más alto entre las cuatro entidades analizadas.
 
 Desde mi punto de vista, este caso demuestra que el crecimiento de una entidad no siempre representa una mejora en su situación financiera. También es importante considerar las condiciones de los activos y las obligaciones que incorpora, así como el trabajo que implica integrar una cartera de clientes y recuperar los créditos que presentan dificultades de pago.
 
