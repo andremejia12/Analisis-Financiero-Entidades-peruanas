@@ -30,7 +30,7 @@ Considero que 2020 permite observar cómo un periodo de crisis puede reflejarse 
 
 **3. El caso de CMAC Piura y la incorporación de CMAC Sullana**
 
-Uno de los casos más particulares del análisis fue el de CMAC Piura. Durante la investigación encontré que, en julio de 2024, la SBS intervino CMAC Sullana y posteriormente declaró a CMAC Piura adjudicataria de su bloque patrimonial de activos y pasivos, incluyendo sus depósitos.
+Uno de los casos más particulares del análisis fue el de CMAC Piura. Durante la investigación encontré que, en julio de 2024, la SBS intervino CMAC Sullana y posteriormente declaró a CMAC Piura adjudicataria de su bloque patrimonial de activos y pasivos, incluyendo sus depósitos. Esto se ve reflejado en su Crecimiento de Activos y en Porcentaje de la Morosidad.
 
 **CMAC PIURA en 2024**
 
