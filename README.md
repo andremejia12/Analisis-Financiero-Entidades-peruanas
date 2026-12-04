@@ -68,6 +68,14 @@ El proyecto tiene un enfoque descriptivo y comparativo. Los resultados permiten 
 
 Las comparaciones consideran las características y particularidades de la información estadística utilizada.
 
+## Documentación del proyecto
+
+Para conocer más sobre el desarrollo y los criterios utilizados en el análisis, puedes consultar los siguientes documentos:
+
+- [Metodología del proyecto](docs/metodologia.md): fuentes de información, extracción, procesamiento y criterios de análisis.
+- [Diccionario de datos](docs/diccionario_datos.md): descripción de las variables e indicadores financieros utilizados.
+- [Apreciación personal y principales hallazgos](docs/apreciacion_personal.md): principales resultados y reflexiones obtenidas durante el análisis.
+
 ## Autor
 
 Paolo Andre Mejia Ambrosio - Estudiante de Ingeniería Informática – Universidad Nacional Federico Villarreal.
