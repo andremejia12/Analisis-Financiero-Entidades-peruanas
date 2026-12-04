@@ -1,76 +1,78 @@
-# Diccionario de datos
+# Diccionario de datos: indicadores y fórmulas
 
 ## 1. Objetivo
 
-Este documento describe las principales variables e indicadores utilizados en el proyecto de análisis financiero comparativo de BCP, Interbank, CMAC Huancayo y CMAC Piura durante el periodo 2020–2025.
+Este documento describe los principales indicadores financieros utilizados en el proyecto, diferenciando aquellos publicados directamente por la SBS de los cálculos propios realizados a partir de los estados financieros.
 
-Su finalidad es facilitar la comprensión de los datos y los criterios empleados en los dashboards de Power BI.
+## 2. Indicadores oficiales SBS
 
-## 2. Variables de identificación
+Los siguientes indicadores se tomaron directamente de las publicaciones de la SBS, sin recalcularlos.
 
-| Variable | Descripción |
-|---|---|
-| Entidad financiera | Nombre de la institución analizada. |
-| Año | Año correspondiente al registro financiero. |
-| Moneda | Moneda en la que se presenta la información: moneda nacional (MN) o moneda extranjera (ME). |
-| Categoría | Clasificación de la información, según el reporte analizado. |
-
-## 3. Indicadores financieros
-
-| Indicador | Descripción | Interpretación |
+| Indicador | Fórmula o definición | Unidad |
 |---|---|---|
-| ROE | Rentabilidad sobre el patrimonio. | Mide la rentabilidad generada respecto al patrimonio de la entidad. |
-| ROA | Rentabilidad sobre los activos. | Mide la capacidad de los activos para generar resultados. |
-| Morosidad | Proporción de créditos atrasados respecto a la cartera de créditos, según la definición SBS utilizada. | Un mayor valor representa una mayor proporción de créditos atrasados. |
-| Liquidez | Ratio de liquidez publicado por la SBS. | Permite evaluar la disponibilidad de recursos líquidos según la definición regulatoria. |
-| Apalancamiento | Pasivo total dividido entre patrimonio. | Expresa la relación entre las obligaciones y los recursos propios. |
-| Eficiencia operativa | Gastos administrativos divididos entre margen financiero bruto. | Un menor resultado representa una menor proporción de gastos administrativos respecto al margen financiero bruto. |
-| Cobertura de provisiones | Provisiones divididas entre créditos atrasados. | Permite evaluar el nivel de cobertura de la cartera atrasada mediante provisiones. |
-| Crecimiento de activos | Variación porcentual de los activos respecto al año anterior. | Permite observar la expansión o reducción del tamaño de la entidad. |
+| ROE | Utilidad neta anualizada / Patrimonio promedio | % |
+| ROA | Utilidad neta anualizada / Activo promedio | % |
+| Morosidad | Créditos atrasados / Créditos directos | % |
+| Liquidez MN | Activos líquidos / Pasivos de corto plazo en moneda nacional | % |
 
-## 4. Variables de tasas de interés
+## 3. Cálculos propios
 
-| Variable | Descripción |
+Los siguientes indicadores se calcularon utilizando información de los estados financieros.
+
+| Indicador | Fórmula | Unidad |
+|---|---|---|
+| Crecimiento de activos | (Activo del año / Activo del año anterior) - 1 | % |
+| Apalancamiento | Pasivo total / Patrimonio | Veces |
+| Eficiencia operativa | Gastos administrativos / Margen financiero bruto | % |
+| Cobertura de provisiones | Provisiones de créditos / Créditos atrasados | % |
+
+**Interpretaciones:**
+
+- **Crecimiento de activos:** permite observar el incremento o reducción anual del tamaño de la entidad.
+- **Apalancamiento:** expresa la relación entre las obligaciones y el patrimonio.
+- **Eficiencia operativa:** un menor resultado representa una mayor eficiencia, al indicar una menor proporción de gastos administrativos respecto al margen financiero bruto.
+- **Cobertura de provisiones:** mide el nivel de provisiones respecto a los créditos atrasados. Coincide con el indicador SBS utilizado en el análisis. Una cobertura superior al 100 % no implica ausencia de riesgo crediticio.
+
+## 4. Tasas implícitas en moneda nacional
+
+Estos indicadores se calcularon a partir de los saldos de los estados financieros y no corresponden a las tasas comerciales publicadas por la SBS.
+
+| Indicador | Fórmula | Unidad |
+|---|---|---|
+| Tasa activa implícita (MN) | Ingresos por créditos directos / Créditos directos brutos | % |
+| Costo de fondeo implícito (MN) | Gastos por obligaciones con el público / Depósitos del público | % |
+| Brecha implícita | Tasa activa implícita - Costo de fondeo implícito | Puntos porcentuales (pp) |
+
+**Consideraciones:**
+
+- La tasa activa implícita aproxima el rendimiento contable de los créditos directos.
+- El costo de fondeo implícito aproxima el costo contable de las obligaciones con el público.
+- La brecha implícita representa la diferencia entre ambos indicadores.
+- Esta brecha no equivale al margen financiero contable.
+
+## 5. Tasas comerciales
+
+Las tasas comerciales corresponden a las tasas efectivas anuales (TEA) promedio de las operaciones de los últimos 30 días útiles al cierre de diciembre.
+
+Para el análisis se utilizaron siete categorías activas y tres categorías pasivas presentes en ambos segmentos comparados.
+
+Se excluyeron categorías sin presencia en cajas municipales, como leasing, factoring y comercio exterior.
+
+El promedio utilizado es aritmético. En las tasas activas se considera el promedio general de cada categoría.
+
+## 6. Tratamiento de valores faltantes
+
+Una celda vacía representa información no publicada o no disponible en la fuente y nunca debe interpretarse como cero.
+
+El crecimiento de activos de 2020 no se presenta porque requiere el saldo de cierre de 2019.
+
+## 7. Unidades y abreviaturas
+
+| Abreviatura | Significado |
 |---|---|
-| Tasa activa | Tasa de interés cobrada por las entidades financieras en sus operaciones de crédito. |
-| Tasa pasiva | Tasa de interés pagada por las entidades financieras por los depósitos captados. |
-| Moneda nacional (MN) | Operaciones expresadas en soles. |
-| Moneda extranjera (ME) | Operaciones expresadas en moneda extranjera. |
-| Categoría de tasa | Clasificación de las tasas según el tipo de operación o producto financiero. |
-| Estado del valor | Identifica si el registro corresponde a un valor publicado y considerado en el análisis. |
-
-## 5. Indicadores derivados
-
-### Apalancamiento
-
-**Fórmula:**
-
-Pasivo total / Patrimonio
-
-### Eficiencia operativa
-
-**Fórmula:**
-
-Gastos administrativos / Margen financiero bruto
-
-### Cobertura de provisiones
-
-**Fórmula:**
-
-Provisiones / Créditos atrasados
-
-### Crecimiento de activos
-
-**Fórmula:**
-
-(Activos del año actual / Activos del año anterior - 1) × 100
-
-El crecimiento de activos para 2020 no se presenta debido a que el análisis comienza en ese año y no se considera el cierre de 2019.
-
-## 6. Consideraciones de interpretación
-
-- Los indicadores ROE, ROA y morosidad corresponden a valores publicados por la SBS.
-- Los indicadores calculados utilizan las fórmulas especificadas en la metodología del proyecto.
-- Las tasas mostradas corresponden al promedio aritmético simple de los valores publicados disponibles.
-- Los valores financieros deben interpretarse considerando las diferencias de tamaño y características de cada entidad.
-- La información de CMAC Piura debe analizarse considerando la incorporación del bloque patrimonial de CMAC Sullana en 2024.
+| SBS | Superintendencia de Banca, Seguros y AFP |
+| MN | Moneda nacional |
+| ME | Moneda extranjera |
+| TEA | Tasa efectiva anual |
+| pp | Puntos porcentuales |
+| S/ millones | Millones de soles |
