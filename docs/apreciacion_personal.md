@@ -10,6 +10,8 @@ Para ponerlo en perspectiva, el BCP registró aproximadamente S/ 203,989 millone
 
 Personalmente, considero que este es uno de los hallazgos más interesantes del proyecto, porque demuestra que una entidad financiera más pequeña también puede gestionar sus recursos de manera rentable y competir en términos de indicadores con instituciones mucho más grandes.
 
+**Comparación del ROE en 2025**
+
 ![CMAC Huancayo vs BCP (ROE) 2025](../images/Huacayo_bcp_roe_2025.png)
 
 **2. El año 2020 fue un periodo complicado para las cuatro entidades**
@@ -22,11 +24,23 @@ En cuanto a la morosidad, encontré diferencias interesantes: CMAC Piura ya pres
 
 Considero que 2020 permite observar cómo un periodo de crisis puede reflejarse en la rentabilidad y en la situación financiera de entidades con modelos de negocio distintos. También me pareció interesante que Huancayo presentara la menor morosidad de las cuatro, mientras que Piura ya mostraba mayores dificultades en la calidad de su cartera.
 
+**Desempeño en 2020**
+
+![Desempeño, Año 2020](../images/Desempeño_2020.png)
+
 **3. El caso de CMAC Piura y la incorporación de CMAC Sullana**
 
 Uno de los casos más particulares del análisis fue el de CMAC Piura. Durante la investigación encontré que, en julio de 2024, la SBS intervino CMAC Sullana y posteriormente declaró a CMAC Piura adjudicataria de su bloque patrimonial de activos y pasivos, incluyendo sus depósitos.
 
+**CMAC PIURA en 2024**
+
+![Caja Piura 2024](../images/CMAC_PIURA_2024.png)
+
 Este acontecimiento tuvo un impacto importante en los indicadores de Piura. Por ejemplo, sus activos crecieron 43.03 % en 2024, pero disminuyeron 17.22 % en 2025. También observé que su apalancamiento llegó a 11.43 veces en 2024, mientras que su ROE cayó hasta 4.04 % y su ROA hasta 0.36 %.
+
+**CMAC PIURA en 2025**
+
+![Caja Piura 2025](../images/CMAC_PIURA_2025.png)
 
 Lo que más me llamó la atención fue que, a pesar de incorporar una mayor cantidad de activos y pasivos, esto no significó una mejora inmediata de su rentabilidad. Por el contrario, su morosidad continuó aumentando y llegó a 9.53 % en 2025, el nivel más alto entre las cuatro entidades analizadas.
 
@@ -41,6 +55,10 @@ Por ejemplo, Interbank registró una morosidad de 2.45 %, inferior al 3.14 % del
 También registró un ratio de liquidez en moneda nacional de 28.92 %, ligeramente superior al 27.76 % del BCP. En el crecimiento de activos, Interbank alcanzó 4.25 %, mientras que el BCP obtuvo 3.62 %.
 
 Me parece interesante porque normalmente podríamos pensar que el banco más grande debería destacar en todos los indicadores. Sin embargo, los resultados muestran que cada entidad puede tener fortalezas diferentes. El BCP destacó por su escala y rentabilidad, mientras que Interbank presentó mejores resultados en morosidad, liquidez y crecimiento de activos durante ese año.
+
+**INTERBANK VS BCP**
+
+![Interbank vs bcp](../images/Interbank_vs_BCP_2025.png)
 
 **5. El tamaño y la rentabilidad no cuentan toda la historia**
 
