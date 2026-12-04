@@ -1,97 +1,82 @@
 # Metodología del proyecto
 
-## 1. Descripción general
+## 1. Objetivo y alcance
 
-El proyecto tiene como objetivo analizar y comparar la evolución financiera de cuatro entidades del sistema financiero peruano durante el periodo 2020–2025:
+El proyecto analiza comparativamente el desempeño financiero de cuatro entidades del sistema financiero peruano durante el periodo 2020–2025:
 
 - Banco de Crédito del Perú (BCP).
 - Interbank.
 - CMAC Huancayo.
 - CMAC Piura.
 
-El análisis comprende información financiera, indicadores de desempeño y tasas de interés, utilizando herramientas de procesamiento de datos y Business Intelligence.
+El análisis comprende estados financieros, indicadores financieros y tasas de interés, considerando las diferencias entre banca múltiple y cajas municipales.
 
 ## 2. Fuentes de información
 
-La fuente principal de información fue la **Superintendencia de Banca, Seguros y AFP (SBS)**, de donde se obtuvieron los reportes estadísticos correspondientes al periodo de estudio.
+La fuente principal fue la Superintendencia de Banca, Seguros y AFP (SBS), mediante sus series estadísticas anuales a diciembre para el periodo 2020–2025. La consulta de información se realizó en noviembre de 2026.
 
-Se utilizaron archivos relacionados con:
+Se utilizaron los siguientes reportes:
 
-- Estados financieros.
-- Indicadores financieros.
-- Tasas de interés activas.
-- Tasas de interés pasivas.
-
-La información fue organizada por entidad, año y moneda, según la disponibilidad de cada reporte.
-
-## 3. Extracción y procesamiento de datos
-
-Se utilizó Python para automatizar la lectura, extracción y consolidación de los archivos Excel descargados de la SBS.
-
-El procesamiento comprendió:
-
-1. Lectura de los archivos originales.
-2. Identificación de las entidades y periodos.
-3. Extracción de las variables necesarias.
-4. Organización y consolidación de la información.
-5. Preparación de los datos para su utilización en Power BI.
-
-También se realizaron comprobaciones de estructura, valores faltantes y consistencia de los datos utilizados.
-
-## 4. Construcción de indicadores
-
-Se trabajó con indicadores publicados por la SBS y otros calculados a partir de la información financiera.
-
-Entre los principales indicadores analizados se encuentran:
-
-| Indicador | Criterio utilizado |
+| Información | Reporte SBS |
 |---|---|
-| ROE | Indicador publicado por la SBS. |
-| ROA | Indicador publicado por la SBS. |
-| Morosidad | Indicador publicado por la SBS. |
-| Liquidez | Ratio publicado por la SBS, según moneda. |
-| Apalancamiento | Pasivo total / Patrimonio. |
-| Eficiencia operativa | Gastos administrativos / Margen financiero bruto. |
-| Cobertura de provisiones | Provisiones / Créditos atrasados. |
-| Crecimiento de activos | Variación porcentual anual de los activos. |
+| Estados financieros | B-2201 y C-1101 |
+| Indicadores financieros | B-2401 y C-1301 |
+| Tasas de interés | FTAMN, FTAME, FTIPMN y FTIPME |
 
-Los indicadores ROE y ROA se tomaron directamente de las publicaciones de la SBS, sin recalcularlos a partir de los estados financieros.
+El archivo Excel fuente del proyecto contiene el detalle de los datos y su diccionario completo.
 
-## 5. Análisis de tasas de interés
+## 3. Tratamiento de la información
 
-Se analizaron las tasas activas y pasivas publicadas por la SBS, diferenciándolas según moneda y categoría.
+Se organizaron los datos por entidad, periodo y moneda, según correspondiera a cada reporte.
 
-Para la visualización de las tasas se utilizó el promedio aritmético simple de los valores publicados disponibles, sin ponderación por volumen de operaciones.
+Se diferenciaron los indicadores oficiales publicados por la SBS de los cálculos propios realizados a partir de los saldos de cierre de los estados financieros.
 
-Las tasas comerciales se analizaron por separado de las tasas implícitas calculadas a partir de información contable.
+Los importes financieros se expresan en millones de soles (S/ millones), según corresponda.
 
-## 6. Visualización y análisis
+## 4. Indicadores oficiales y cálculos propios
 
-Se utilizó Power BI para construir un modelo de datos y desarrollar dashboards interactivos.
+**Indicadores tomados directamente de la SBS:**
 
-Se emplearon medidas DAX, relaciones entre tablas y filtros para facilitar la comparación entre entidades, años y monedas.
+- ROE.
+- ROA.
+- Morosidad.
+- Liquidez en moneda nacional.
 
-El dashboard se organizó en cinco secciones:
+Estos indicadores se utilizaron sin recalcularlos.
 
-- Metodología y diccionario de datos.
-- Análisis financiero.
-- Indicadores financieros.
-- Tasas de interés.
-- Resumen ejecutivo.
+**Indicadores calculados a partir de los saldos de cierre:**
 
-## 7. Consideraciones y limitaciones
+- Crecimiento de activos.
+- Apalancamiento.
+- Eficiencia operativa.
+- Cobertura de provisiones.
+- Tasa activa implícita en moneda nacional.
+- Costo de fondeo implícito en moneda nacional.
+- Brecha implícita de tasas.
 
-- El periodo de análisis comprende los años 2020–2025.
-- El crecimiento de activos para 2020 no se calcula debido a que se requiere información del cierre de 2019.
-- Los resultados de las entidades no deben interpretarse sin considerar sus diferencias de tamaño y tipo de institución.
-- CMAC Piura incorporó el bloque patrimonial de CMAC Sullana durante 2024, por lo que algunos cambios en sus cifras deben interpretarse considerando este acontecimiento.
-- El promedio de tasas utilizado es aritmético simple y no representa necesariamente la tasa promedio ponderada de las operaciones del sistema financiero.
+Las fórmulas y definiciones se detallan en el diccionario de datos.
 
-## 8. Herramientas utilizadas
+## 5. Metodología de tasas de interés
 
-- **Python:** extracción, procesamiento y consolidación de datos.
-- **Pandas y herramientas de lectura Excel:** manipulación de información.
-- **Power BI:** modelado, visualización y análisis.
-- **DAX:** elaboración de medidas e indicadores.
-- **Excel:** almacenamiento y revisión de información.
-- **GitHub:** documentación y presentación del proyecto.
+Se analizaron las tasas efectivas anuales (TEA) promedio de las operaciones correspondientes a los últimos 30 días útiles al cierre de diciembre de cada año.
+
+La comparación comprende siete categorías de tasas activas y tres categorías de tasas pasivas presentes en ambos segmentos: banca múltiple y cajas municipales.
+
+Se excluyeron categorías sin presencia en las cajas municipales, como leasing, factoring y comercio exterior, para mantener la comparabilidad.
+
+Se utilizó el promedio aritmético de los valores publicados. En las tasas activas se consideró el promedio general de cada categoría.
+
+Las tasas comerciales se analizaron por separado de las tasas implícitas calculadas a partir de los estados financieros.
+
+## 6. Tratamiento de datos faltantes
+
+Una celda vacía representa ausencia de información publicada por la SBS y no debe interpretarse como un valor igual a cero.
+
+El crecimiento de activos para 2020 no se presenta porque su cálculo requiere el saldo de cierre de 2019, que no forma parte del periodo de análisis considerado.
+
+## 7. Consideraciones para la interpretación
+
+- Las entidades pertenecen a segmentos diferentes y presentan tamaños y características distintas.
+- Los indicadores deben interpretarse considerando sus respectivas fórmulas y unidades.
+- CMAC Piura incorporó el bloque patrimonial de CMAC Sullana durante 2024. Este hecho debe considerarse al interpretar las variaciones de sus cifras financieras.
+- La brecha de tasas implícita es una aproximación basada en ingresos y gastos contables; no representa el margen financiero contable de la entidad.
